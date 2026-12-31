@@ -69,3 +69,7 @@ Malzeme tercihleri, kategori sayıları, özel malzemeler, mevcut açık menü v
 - **Başka Öner** mevcut ekrandaki yemekleri önce aday havuzundan çıkarır. Yeterli alternatif yoksa eksik kalan sayı eski menüden tamamlanabilir.
 - Önceki günleri veya kalıcı öneri geçmişini kontrol eden bir tekrar kuralı eklenmedi.
 - Art arda **Başka Öner** tıklamalarında son birkaç menüde gösterilen yemekler geçici oturum belleğinde kısa süreliğine geriye alınır; bu liste sayfa kapatılınca kaybolur ve günler arasında tekrar kuralı oluşturmaz.
+
+## Son mobil görünüm düzeltmesi
+
+Menü kategorilerinin kartları artık ekran genişliğine göre otomatik sütun sayısı kullanır. iPhone gibi dar ekranlarda her kategori tam genişlikte görünür; ad, eksi düğmesi, sayı ve artı düğmesi üst üste binmez. Service Worker önbellek sürümü de `v2` olarak güncellendi.
