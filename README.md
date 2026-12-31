@@ -1,0 +1,2 @@
+# bugunnepisirsem
+Uygulama
