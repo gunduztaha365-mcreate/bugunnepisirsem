@@ -73,3 +73,13 @@ Malzeme tercihleri, kategori sayıları, özel malzemeler, mevcut açık menü v
 ## Son mobil görünüm düzeltmesi
 
 Menü kategorilerinin kartları artık ekran genişliğine göre otomatik sütun sayısı kullanır. iPhone gibi dar ekranlarda her kategori tam genişlikte görünür; ad, eksi düğmesi, sayı ve artı düğmesi üst üste binmez. Service Worker önbellek sürümü de `v2` olarak güncellendi.
+
+
+## v8 – Menü kategori düğmeleri
+
+- Telefon ekranlarında yemek türü sayaçları tek sütunda gösterilir; +/− düğmeleri etiket alanından ayrı ve sabit genişliktedir.
+- Sayaç düğmeleri en az 40×40 px dokunma alanına sahiptir.
+- Tabletlerde iki, geniş masaüstü ekranlarda üç sütun kullanılır.
+- Service Worker önbelleği `bugun-ne-pisirsem-v8` olarak yenilendi.
+
+Güncelleme için GitHub deposundaki `index.html` ve `sw.js` dosyalarını birlikte değiştirin. iPhone'da siteyi Safari'de yenileyin; gerekirse açık PWA'yı tamamen kapatıp tekrar açın.

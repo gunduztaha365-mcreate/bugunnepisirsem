@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bugun-ne-pisirsem-v2';
+const CACHE_NAME = 'bugun-ne-pisirsem-v8';
 const APP_FILES = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', event => {
